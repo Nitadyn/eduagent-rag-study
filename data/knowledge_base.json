@@ -1,0 +1,52 @@
+[
+  {
+    "chunk_id": "D1_fisika_newton_chunk01",
+    "source_doc": "IndoSum-style Physics Summary",
+    "source_type": "static",
+    "language": "id",
+    "subject": "Fisika",
+    "topic": "Hukum Newton",
+    "page_number": 1,
+    "text": "Hukum I Newton atau hukum inersia menyatakan bahwa benda diam akan tetap diam dan benda bergerak lurus beraturan akan tetap bergerak jika resultan gaya sama dengan nol. Rumus utama yang sering digunakan adalah sigma F sama dengan nol."
+  },
+  {
+    "chunk_id": "D1_fisika_newton_chunk02",
+    "source_doc": "IndoSum-style Physics Summary",
+    "source_type": "static",
+    "language": "id",
+    "subject": "Fisika",
+    "topic": "Hukum Newton",
+    "page_number": 1,
+    "text": "Hukum II Newton menjelaskan hubungan antara gaya, massa, dan percepatan. Besar gaya resultan sama dengan massa dikali percepatan, ditulis F = m x a. Semakin besar massa, semakin besar gaya yang diperlukan untuk menghasilkan percepatan."
+  },
+  {
+    "chunk_id": "D1_biologi_fotosintesis_chunk01",
+    "source_doc": "IndoSum-style Biology Summary",
+    "source_type": "static",
+    "language": "id",
+    "subject": "Biologi",
+    "topic": "Fotosintesis",
+    "page_number": 2,
+    "text": "Fotosintesis adalah proses tumbuhan membuat glukosa dengan bantuan cahaya matahari, karbon dioksida, dan air. Proses ini berlangsung di kloroplas dan menghasilkan oksigen sebagai produk samping."
+  },
+  {
+    "chunk_id": "D2_ocr_quality_chunk01",
+    "source_doc": "Scanned Images OCR and VLM Notes",
+    "source_type": "static",
+    "language": "id",
+    "subject": "Teknologi",
+    "topic": "OCR Gambar Buram",
+    "page_number": 1,
+    "text": "Kualitas OCR dipengaruhi oleh fokus kamera, pencahayaan, resolusi, kemiringan teks, dan kontras antara tulisan dan latar. Gambar yang gelap atau buram harus ditolak atau diminta ulang agar sistem tidak menebak isi teks."
+  },
+  {
+    "chunk_id": "D3_learning_behavior_chunk01",
+    "source_doc": "Student Performance and Learning Behavior",
+    "source_type": "static",
+    "language": "id",
+    "subject": "Belajar",
+    "topic": "To-do List Belajar",
+    "page_number": 1,
+    "text": "To-do list belajar yang efektif sebaiknya spesifik, terukur, dan dibatasi jumlahnya. Contoh tugas yang baik adalah menghafal tiga rumus utama, mengerjakan lima soal latihan, dan meninjau ulang catatan dalam 20 menit."
+  }
+]

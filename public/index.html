@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EduAgent - Intelligent Study Note Organizer</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">AI01 Final Project</p>
+        <h1>EduAgent</h1>
+      </div>
+      <div class="status" id="apiStatus">Checking API...</div>
+    </header>
+
+    <main class="layout">
+      <section class="workspace">
+        <form id="analyzeForm" class="panel">
+          <div class="panelHeader">
+            <div>
+              <h2>Analisis Catatan Belajar</h2>
+              <p>Unggah foto materi atau tempel teks OCR/manual untuk membuat ringkasan, istilah kunci, dan to-do list.</p>
+            </div>
+          </div>
+
+          <label class="field">
+            <span>Pertanyaan atau instruksi</span>
+            <input id="question" name="question" type="text" value="Tolong rangkum materi ini dan buatkan to-do list belajar." required>
+          </label>
+
+          <div class="gridTwo">
+            <label class="field">
+              <span>Mata pelajaran</span>
+              <select id="subject" name="subject">
+                <option value="Umum">Auto / Umum</option>
+                <option>Fisika</option>
+                <option>Biologi</option>
+                <option>Matematika</option>
+                <option>Ekonomi</option>
+                <option>Sejarah</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Level</span>
+              <select id="level" name="level">
+                <option>SMP</option>
+                <option selected>SMA</option>
+                <option>Kuliah</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="dropzone" for="imageInput">
+            <input id="imageInput" name="image" type="file" accept="image/png,image/jpeg,image/webp">
+            <span class="uploadIcon">+</span>
+            <strong>Upload foto materi</strong>
+            <small id="fileName">JPG, PNG, atau WebP. Foto tidak disimpan permanen di server.</small>
+          </label>
+
+          <label class="field">
+            <span>Teks manual / hasil OCR</span>
+            <textarea id="manualText" name="manualText" rows="9" placeholder="Contoh: Fotosintesis adalah proses tumbuhan membuat makanan dengan cahaya matahari..."></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn">Analisis Materi</button>
+            <button type="button" class="secondary" id="sampleBtn">Isi Contoh</button>
+          </div>
+          <p class="message" id="formMessage"></p>
+        </form>
+
+        <section class="resultArea" id="resultArea" aria-live="polite">
+          <div class="emptyState">
+            <h2>Hasil EduAgent tampil di sini</h2>
+            <p>Output mengikuti requirement: JSON valid, evidence chunk, confidence score, warning guardrail, dan checklist belajar.</p>
+          </div>
+        </section>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel compact">
+          <h2>Semantic Search</h2>
+          <div class="searchRow">
+            <input id="searchInput" type="search" placeholder="Cari catatan atau topik...">
+            <button id="searchBtn" class="iconButton" title="Cari">Go</button>
+          </div>
+          <div id="searchResults" class="miniList"></div>
+        </section>
+
+        <section class="panel compact">
+          <h2>Riwayat Catatan</h2>
+          <div id="notesList" class="miniList"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

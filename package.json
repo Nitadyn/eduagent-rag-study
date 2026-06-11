@@ -1,0 +1,25 @@
+{
+  "name": "eduagent-rag-study-organizer",
+  "version": "1.0.0",
+  "description": "EduAgent full-stack RAG study note organizer for AI01 final project.",
+  "main": "backend/server.js",
+  "scripts": {
+    "install:deps": "node -e \"console.log('No external npm dependencies are required.')\"",
+    "start": "node backend/server.js",
+    "backend": "node backend/server.js",
+    "frontend": "node backend/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "eduagent",
+    "rag",
+    "gemini",
+    "study-notes",
+    "ai"
+  ],
+  "author": "Anita Damayanti",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
